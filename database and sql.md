@@ -1,0 +1,2 @@
+### JSON_MERGE_PATCH
+`JSON_MERGE_PATCH(existing, incoming)` combines two JSON values using the JSON Merge Patch rules. Example, merging `{"status": "new"}` into `{"status": "old", "owner": "sam"}` produces `{"status": "new", "owner": "sam"}`. This is the merge path when a row exists and replace is false; otherwise the code can replace the whole `META` value.
